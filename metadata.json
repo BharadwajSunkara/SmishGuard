@@ -1,0 +1,5 @@
+{
+  "name": "SmishGuard AI",
+  "description": "A cybersecurity tool that uses AI to detect smishing attacks by analyzing psychological triggers and verifying claims via Google Search.",
+  "requestFramePermissions": []
+}
