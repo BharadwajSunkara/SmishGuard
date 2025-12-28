@@ -1,6 +1,7 @@
+
 {
   "id": "/",
-  "name": "SmishGuard AI",
+  "name": "SmishGuard",
   "short_name": "SmishGuard",
   "start_url": "/",
   "display": "standalone",

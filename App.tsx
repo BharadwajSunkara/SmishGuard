@@ -161,7 +161,7 @@ const App: React.FC = () => {
                 <Lock className="w-5 h-5 text-white" />
               </div>
               <span className="text-xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-slate-900 to-slate-600 dark:from-white dark:to-slate-400">
-                SmishGuard AI
+                SmishGuard
               </span>
             </div>
             
@@ -291,7 +291,7 @@ const App: React.FC = () => {
       {/* Footer */}
       <footer className="border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 py-8 mt-auto transition-colors duration-300">
         <div className="max-w-7xl mx-auto px-4 text-center text-slate-500 text-sm">
-          <p>© {new Date().getFullYear()} SmishGuard AI Security. Powered by Google Gemini.</p>
+          <p>© {new Date().getFullYear()} SmishGuard Security. Powered by Google Gemini.</p>
         </div>
       </footer>
     </div>

@@ -1,5 +1,6 @@
-// Service Worker for SmishGuard AI
-const CACHE_NAME = 'smishguard-v1';
+
+// Service Worker for SmishGuard
+const CACHE_NAME = 'smishguard-v2';
 const urlsToCache = [
   '/',
   '/index.html',
